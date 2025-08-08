@@ -18,6 +18,7 @@ A standalone GUI for downloading/uploading `printer.cfg` and managing the Creali
 - `pyinstaller` (for building an `.exe`)
 
 ## Build instructions
+Use the Build.bat to install dependensies automatically or:
 ```bash
 pip install -r requirements.txt
 pyinstaller --onefile --noconsole k1c_cfg_tool.py
