@@ -1,10 +1,10 @@
 # K1C Printer Config Tool
 
-A standalone GUI for downloading/uploading `printer.cfg` and managing the Creality Helper Script for K1-K1C printers.
+A standalone GUI for downloading/uploading `.cfg` and managing the Creality Helper Script for K1-K1C printers.
 
 ## Features
 - Auto network scan to locate the printer by IP.(ssh port, with K1C confirmation, might not work with v3)
-- Download  Upload `printer.cfg` directly over SSH.
+- Download / Upload `.cfg` directly over SSH.
 - Install Helper Script from ''GitHubGuilouz Creality-Helper-Script''
 - Upload helper `.sh` or `.zip` directly to the printer.(offline mode)
 - Open helper menu in a terminal session, one button press.
