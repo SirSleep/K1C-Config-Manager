@@ -11,6 +11,8 @@ A standalone GUI for downloading/uploading `printer.cfg` and managing the Creali
 
 ⚠️ DO NOT REMOVE POWER DURING ANY ACTION WITH THIS PROGRAM!  
 ⚠️ After uploading or changing settings, it is recommended to power the printer OFF and ON.
+This MAY work if you are lucky, it'll also maybe make your printer explode, what do i know.
+Use at your risk! Use at your risk! Use at your risk! Use at your risk! 
 
 ## Requirements (source build)
 - Python 3.9+
