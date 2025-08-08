@@ -15,7 +15,7 @@ This MAY work if you are lucky, it'll also maybe make your printer explode, what
 Use at your risk! Use at your risk! Use at your risk! Use at your risk! 
 
 ## Requirements (source build)
--  Python 3.13.6
+-  Python 3.13.6+
 - `paramiko` (install with `pip install -r requirements.txt`)
 - `pyinstaller` (for building an `.exe`)
 
