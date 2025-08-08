@@ -1,0 +1,23 @@
+# K1C Printer Config Tool
+
+A standalone GUI for downloading/uploading `printer.cfg` and managing the Creality Helper Script for K1-K1C printers.
+
+## Features
+- Auto network scan to locate the printer by IP.(ssh port, with K1C confirmation, might not work with v3)
+- Download  Upload `printer.cfg` directly over SSH.
+- Install Helper Script from ''GitHubGuilouz Creality-Helper-Script''
+- Upload helper `.sh` or `.zip` directly to the printer.(offline mode)
+- Open helper menu in a terminal session, one button press.
+
+⚠️ DO NOT REMOVE POWER DURING ANY ACTION WITH THIS PROGRAM!  
+⚠️ After uploading or changing settings, it is recommended to power the printer OFF and ON.
+
+## Requirements (source build)
+- Python 3.9+
+- `paramiko` (install with `pip install -r requirements.txt`)
+- `pyinstaller` (for building an `.exe`)
+
+## Build instructions
+```bash
+pip install -r requirements.txt
+pyinstaller --onefile --noconsole k1c_cfg_tool.py
